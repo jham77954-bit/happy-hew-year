@@ -1,0 +1,15 @@
+#include<iostream>
+using namespace std;
+int main(){
+    int cp,sp;
+    cout<<"enter cp:";
+    cin>>cp;
+    cout<<"enter sp:";
+    cin>>sp;
+    if(cp>sp)
+    cout<<"loss  "<<cp-sp;
+    else if(sp>cp)
+cout<<"profit  "<<sp-cp;
+else
+cout<<"no profit no loss";
+}

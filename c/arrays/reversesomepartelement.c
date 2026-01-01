@@ -1,0 +1,29 @@
+#include<stdio.h>
+void rev(int arr[],int si,int ei){
+    for(int i=si,j=ei;i<j;i++,j--){
+        int temp=arr[i];
+        arr[i]=arr[j];
+        arr[j]= temp;
+    }
+return ;
+
+}
+// int main(){                      //this is(commented) done through loops;
+//     int arr[6]={4,5,6,7,8,9};
+//     int i;
+//     int j;
+//     for(int i=1,j=4;i<=j;i++,j--){
+// int temp=arr[i];
+// arr[i]=arr[j];
+// arr[j]=temp;}
+//     for(int i=0;i<=5;i++){
+
+// printf("%d  ",arr[i]);}
+int main(){
+   int arr[6]={4,5,6,7,8,9};
+   rev(arr, 1,4);  //index 1-4 reverse
+   for(int i=0;i<=5;i++){
+ printf("%d  ",arr[i]);
+}
+    return 0;
+}

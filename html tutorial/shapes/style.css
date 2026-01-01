@@ -1,0 +1,38 @@
+*{
+padding: 0%;
+    margin: 0%;
+}
+body,html{
+    height: 100%;
+    width: 100%;
+}
+body{
+    height: 100px;
+    width: 100%;
+    /* display: flex; */
+    background-color: aqua;
+}
+main{
+    display: flex;
+    height: 100%;
+    width: 100%;
+}
+#box1{height: 100%;
+    width: 100%;
+
+    background-color: rgb(196, 99, 14);
+
+}
+#box2{
+height: 100%;
+    width: 100%;
+    background-color: rgb(240, 23, 77);
+
+}
+#box3{
+height: 100%;
+    width: 100%;
+    
+    background-color: rgb(48, 9, 219);
+
+}

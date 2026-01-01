@@ -1,0 +1,24 @@
+*{
+margin: 0%;
+padding: 0%;
+}
+body,html{
+    height: 100%;
+    width: 100%;
+}
+body{
+    background: rgb(88, 129, 204);
+}
+
+.jha{
+    color: rgb(68, 17, 222);
+    text-align: center;
+    font-weight: bolder;
+     background-color: rgb(155, 236, 4);
+}
+h2{
+
+    margin: 10px;
+    padding: 10px;
+    background-color: rgb(173, 57, 57);
+}
